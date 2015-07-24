@@ -5,7 +5,7 @@ Welcome to the exercise wiki!
 <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.3.15/angular.min.js">
 <script type='text/javascript'>
 $(function () {
-  $('#Add').on('click', function () {
+  $('#aaa').on('click', function () {
     $('<p>Text</p>').appendTo('#Content');
   });
 });
