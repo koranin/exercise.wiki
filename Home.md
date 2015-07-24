@@ -1,20 +1,12 @@
 Welcome to the exercise wiki!
 
-<div id="Content">
-    <button id="Add">Add Text</button>
+<div id="myholder">
 </div>
 
 <link rel="stylesheet" type="text/css" href="http://www.jointjs.com/downloads/joint.min.css" />
 <script type="text/javascript" src="http://www.jointjs.com/downloads/joint.min.css"></script>
 <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.3.15/angular.min.js">
 <script type='text/javascript'>
-$(function () {
-  $('#Content').on('click', function () {
-    $('<p>KS Test</p>').appendTo('#Content');
-  });
-});
-
-
 var graph = new joint.dia.Graph;
 
 var paper = new joint.dia.Paper({
