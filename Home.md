@@ -10,7 +10,7 @@ Welcome to the exercise wiki!
 <script type='text/javascript'>
 $(function () {
   $('#Content').on('click', function () {
-    $('<p>Text</p>').appendTo('#Content');
+    $('<p>KS Test</p>').appendTo('#Content');
   });
 });
 
